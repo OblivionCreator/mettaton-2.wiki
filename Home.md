@@ -12,3 +12,11 @@ Commands:
 |                     | Field                | Search Query |      |
 | delete              | ID                   | confirm      |      |
 | set                 | ID                   | Field        | Data |
+
+GM Commands:
+
+| Command                            | Field(s) |
+|------------------------------------|----------|
+| approve<br>deny<br>pending<br>kill | ID       |
+| undelete                           | ID       |
+| setGMChannel                       |          |
