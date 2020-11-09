@@ -4,7 +4,7 @@ Commands:
 
 | Command             | Field(s)             |              |      |
 |---------------------|----------------------|--------------|------|
-| register reregister | ID (If Resubmitting) |              |      |
+| register<br>reregister | ID (If Resubmitting) |              |      |
 | view                | Character ID         |              |      |
 | list                | Page Number          |              |      |
 |                     | User Mention or ID   | Page Number  |      |
