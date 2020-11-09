@@ -4,7 +4,7 @@ Commands:
 
 | Command             | Field(s)             |              |      |
 |---------------------|----------------------|--------------|------|
-| register<br>reregister | ID (If Resubmitting) |              |      |
+| [register](https://github.com/OblivionCreator/mettaton-2.py/wiki/Register)<br>[reregister](https://github.com/OblivionCreator/mettaton-2.py/wiki/Register) | ID (If Resubmitting) |              |      |
 | view                | Character ID         |              |      |
 | list                | Page Number          |              |      |
 |                     | User Mention or ID   | Page Number  |      |
