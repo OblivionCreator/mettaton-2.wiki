@@ -22,7 +22,4 @@ Valid Fields:
 | Background                         | <INFO>                                | User-Defined Input. Can be anything.                                                       |
 | Personality                        | <INFO>                                | User-Defined Input. Can be anything.                                                       |
 | Prefilled<br>Prefilled Application | <INFO>                                | User-Defined Input. Can be anything.                                                       |
-| Custom                             | <INFO>                                | Custom fields. - Will bring up anything matching, including fields and data in the fields. |
-|                                    |                                       |                                                                                            |
-|                                    |                                       |                                                                                            |
-|                                    |                                       |                                                                                            |
+| Custom                             | <INFO>                                | Custom fields. - Will bring up anything matching, including fields and data in the fields.
