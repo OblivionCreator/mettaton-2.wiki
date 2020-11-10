@@ -10,15 +10,19 @@ rp!search Field **MESSAGE** will search a specified field for that character.
 
 Valid Fields:
 
-| Owner<br>OwnerID                   | @MENTION<br>User ID                   |                                                                                            |
+| Field                              | Valid Data                            | Info                                                                                       |
 |------------------------------------|---------------------------------------|--------------------------------------------------------------------------------------------|
-| Status                             | Approved<br>Denied<br>Pending<br>Dead |                                                                                            |
-| ID<br>charID                       | Character ID                          |                                                                                            |
+| Owner<br>OwnerID                   | @MENTION<br>User ID                   | Brings up characters belonging to selected user.                                           |
+| Status                             | Approved<br>Denied<br>Pending<br>Dead | Brings up characters with the selected status.                                             |
+| ID<br>charID                       | Character ID                          | Mostly Redundant - Use rp!view instead.                                                    |
 | Age                                | <INFO>                                | User-Defined Input. Can be anything.                                                       |
-| Gender                             |                                       | User-Defined Input. Can be anything.                                                       |
-| Abilities/Tools<br>Abilities       |                                       | User-Defined Input. Can be anything.                                                       |
-| Appearance                         |                                       | User-Defined Input. Can be anything.                                                       |
-| Background                         |                                       | User-Defined Input. Can be anything.                                                       |
-| Personality                        |                                       | User-Defined Input. Can be anything.                                                       |
-| Prefilled<br>Prefilled Application |                                       | User-Defined Input. Can be anything.                                                       |
-| Custom                             |                                       | Custom fields. - Will bring up anything matching, including fields and data in the fields. |
+| Gender                             | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Abilities/Tools<br>Abilities       | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Appearance                         | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Background                         | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Personality                        | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Prefilled<br>Prefilled Application | <INFO>                                | User-Defined Input. Can be anything.                                                       |
+| Custom                             | <INFO>                                | Custom fields. - Will bring up anything matching, including fields and data in the fields. |
+|                                    |                                       |                                                                                            |
+|                                    |                                       |                                                                                            |
+|                                    |                                       |                                                                                            |
